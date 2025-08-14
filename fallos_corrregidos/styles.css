@@ -1,0 +1,105 @@
+body {
+    background-color: white;
+    font: 14px sans-serif;
+    text-align: center;
+    color: black;
+}
+.navbar-custom {
+    background-color: #b38e5d; /* Color dorado */
+}
+.navbar-custom .navbar-brand, 
+.navbar-custom .nav-link {
+    color: white; /* Texto blanco */
+}
+.navbar-custom .nav-link:hover {
+    color: #500e34; /* Color guinda al pasar el cursor */
+}
+.container {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 50px;
+}
+.card-header {
+    background-color: #b38e5d;
+    color: white;
+    font-weight: bold;
+}
+.btn-primary {
+    background-color: #b38e5d; /* Color dorado */
+    color: white; /* Texto blanco */
+    border: none; /* Sin borde */
+    padding: 10px 20px;
+    text-decoration: none; /* Elimina subrayado en enlaces */
+    border-radius: 5px; /* Bordes redondeados */
+    transition: background-color 0.3s ease; /* Transición suave al pasar el cursor */
+}
+.btn-primary:hover {
+    background-color: #500e34; /* Color guinda */
+    color: white; /* Asegura que el texto permanezca visible */
+    cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+}
+.form-control {
+    background-color: #72164b;
+    color: white;
+    border-color: #ccc;
+}
+.form-control:focus {
+    background-color: #4f4f4f;
+    color: white;
+    border-color: #66afe9;
+    box-shadow: none;
+}
+.alert-primary {
+    background-color: #72164b;
+    color: white;
+    font-weight: bold;
+}
+.page-header {
+    margin-bottom: 20px;
+}
+.btn-primary:active {
+    background-color: #500e34; /* Color guinda cuando está presionado */
+    color: white;
+}
+
+/* Estilo cuando el botón es clickeado (enfocado) */
+.btn-primary:focus {
+    background-color: #500e34; /* Mantenemos el color guinda después de haber sido presionado */
+    outline: none; /* Elimina el borde de enfoque por defecto */
+}
+.badge-danger {
+    background-color: #dc3545;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.badge-warning {
+    background-color: #ffc107;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.badge-success {
+    background-color: #28a745;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+table {
+    width: 100%;
+    margin-top: 20px;
+}
+.form-control {
+    background-color: #72164b; /* Color de fondo del input */
+    color: white; /* Color del texto del input */
+    border-color: #ccc; /* Color del borde del input */
+}
+.form-control:focus {
+    background-color: #4cae4c; /* Color de fondo del input al enfocar */
+    color: white; /* Color del texto del input al enfocar */
+    border-color: #66afe9; /* Color del borde del input al enfocar */
+    box-shadow: none; /* Eliminar sombra predeterminada de Bootstrap */
+}

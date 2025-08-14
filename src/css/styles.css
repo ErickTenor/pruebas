@@ -1,0 +1,745 @@
+/* ——————————————————————————————————————————————————————————
+   1. FUENTES
+   —————————————————————————————————————————————————————————— */
+/* Montserrat Thin (100) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 100;
+  src: url('/src/fonts/Montserrat-Thin.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Thin Italic (100 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 100;
+  src: url('/src/fonts/Montserrat-ThinItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat ExtraLight (200) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 200;
+  src: url('/src/fonts/Montserrat-ExtraLight.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat ExtraLight Italic (200 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 200;
+  src: url('/src/fonts/Montserrat-ExtraLightItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Light (300) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 300;
+  src: url('/src/fonts/Montserrat-Light.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Light Italic (300 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 300;
+  src: url('/src/fonts/Montserrat-LightItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Regular (400) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400;
+  src: url('/src/fonts/Montserrat-Regular.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Italic (400 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 400;
+  src: url('/src/fonts/Montserrat-Italic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Medium (500) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 500;
+  src: url('/src/fonts/Montserrat-Medium.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Medium Italic (500 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 500;
+  src: url('/src/fonts/Montserrat-MediumItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat SemiBold (600) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 600;
+  src: url('/src/fonts/Montserrat-SemiBold.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat SemiBold Italic (600 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 600;
+  src: url('/src/fonts/Montserrat-SemiBoldItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Bold (700) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/src/fonts/Montserrat-Bold.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Bold Italic (700 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 700;
+  src: url('/src/fonts/Montserrat-BoldItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat ExtraBold (800) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 800;
+  src: url('/src/fonts/Montserrat-ExtraBold.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat ExtraBold Italic (800 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 800;
+  src: url('/src/fonts/Montserrat-ExtraBoldItalic.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Black (900) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 900;
+  src: url('/src/fonts/Montserrat-Black.otf') format('opentype');
+  font-display: swap;
+}
+/* Montserrat Black Italic (900 italic) */
+@font-face {
+  font-family: 'Montserrat';
+  font-style: italic;
+  font-weight: 900;
+  src: url('/src/fonts/Montserrat-BlackItalic.otf') format('opentype');
+  font-display: swap;
+}
+
+
+
+/* ——————————————————————————————————————————————————————————
+   2. ESTILOS GENERALES
+   —————————————————————————————————————————————————————————— */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: white;
+  font: 14px sans-serif;
+  text-align: center;
+  color: black;
+}
+
+.navbar-custom {
+  background-color: #b38e5d; /* Color dorado */
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: white; /* Texto blanco */
+}
+.navbar-custom .nav-link:hover {
+  color: #500e34; /* Color guinda al pasar el cursor */
+}
+
+.container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.card-header {
+  background-color: #b38e5d;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #b38e5d; /* Color dorado */
+  color: white; /* Texto blanco */
+  border: none; /* Sin borde */
+  padding: 10px 20px;
+  text-decoration: none; /* Elimina subrayado en enlaces */
+  border-radius: 5px; /* Bordes redondeados */
+  transition: background-color 0.3s ease; /* Transición suave al pasar el cursor */
+}
+.btn-primary:hover {
+  background-color: #500e34; /* Color guinda */
+  color: white; /* Asegura que el texto permanezca visible */
+  cursor: pointer; /* Cambia el cursor al pasar sobre el botón */
+}
+.btn-primary:active,
+.btn-primary:focus {
+  background-color: #500e34; /* Color guinda activo/enfocado */
+  outline: none; /* Elimina el borde de enfoque por defecto */
+}
+
+.form-control {
+  background-color: #06090f; /* Color de fondo del input */
+  color: white; /* Color del texto del input */
+  border-color: #ccc; /* Color del borde del input */
+}
+.form-control:focus {
+  background-color: #a1747d; /* Color de fondo del input al enfocar */
+  color: white; /* Color del texto del input al enfocar */
+  border-color: #66afe9; /* Color del borde del input al enfocar */
+  box-shadow: none; /* Eliminar sombra predeterminada de Bootstrap */
+}
+
+.alert-primary {
+  background-color: #72164b;
+  color: white;
+  font-weight: bold;
+}
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.badge-danger {
+  background-color: #dc3545;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.badge-warning {
+  background-color: #ffc107;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.badge-success {
+  background-color: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+/* ——————————————————————————————————————————————————————————
+   3. ESTILOS LOGIN / WRAPPER
+   —————————————————————————————————————————————————————————— */
+.wrapper {
+  max-width: 380px;
+  /*margin: 80px auto;*/
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.wrapper h2 {
+  margin-bottom: 15px;
+  font-size: 1.8em;
+  font-weight: 500;
+}
+
+.wrapper p {
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.wrapper .form-control {
+  height: 45px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  padding: 0 12px;
+}
+
+.wrapper .btn-primary {
+  width: 50%;
+  padding: 10px 0;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.help-block {
+  color: #d9534f;
+  text-align: left;
+  font-size: 0.9em;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+body {
+  font-family: 'Montserrat';
+  font-size: 14px;
+  background-color: white;
+  text-align: center;
+  color: black;
+}
+
+.navbar-custom {
+  font-family: 'Montserrat';
+  background-color: #b38e5d;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  font-family: 'Montserrat';
+  color: white;
+}
+.navbar-custom .nav-link:hover {
+  color: #500e34;
+}
+
+.container {
+  font-family: 'Montserrat';
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+.card-header {
+  font-family: 'Montserrat';
+  background-color: #b38e5d;
+  color: white;
+  font-weight: bold;
+}
+
+.btn-primary {
+  font-family: 'Montserrat';
+  background-color: #b28e5d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #500e34;
+  cursor: pointer;
+}
+.btn-primary:active,
+.btn-primary:focus {
+  background-color: #500e34;
+  outline: none;
+}
+
+.form-control {
+  font-family: 'Montserrat';
+  background-color: #72164b;
+  color: white;
+  border-color: #ccc;
+}
+.form-control:focus {
+  background-color: #a1747d;
+  border-color: #7f4453;
+  box-shadow: none;
+}
+
+.alert-primary {
+  font-family: 'Montserrat';
+  background-color: #72164b;
+  color: white;
+  font-weight: bold;
+}
+
+.page-header {
+  font-family: 'Montserrat';
+  margin-bottom: 20px;
+}
+
+.badge-danger,
+.badge-warning,
+.badge-success {
+  font-family: 'Montserrat';
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.badge-danger {
+  background-color: #dc3545;
+  color: white;
+}
+.badge-warning {
+  background-color: #ffc107;
+  color: black;
+}
+.badge-success {
+  background-color: #28a745;
+  color: white;
+}
+
+table {
+  font-family: 'Montserrat';
+  width: 100%;
+  margin-top: 20px;
+}
+
+
+/* ——————————————————————————————————————————————————————————
+   3. ESTILOS LOGIN / WRAPPER
+   —————————————————————————————————————————————————————————— */
+/* logo encima de Login */
+.login-logo {
+  display: block;          /* para que tome toda la línea y podamos centrarlo */
+  margin: 0 auto 20px;     /* 20px de espacio abajo */
+  width: auto;             /* ajústalo al tamaño que necesites */
+  height: auto;            /* mantiene proporción */
+}
+
+.login-page {
+  display: flex;
+  align-items: center;    /* centra verticalmente */
+  justify-content: center; /* centra horizontalmente */
+  height: 100vh;          /* ocupar toda la altura de la ventana */
+  margin: 0;              /* eliminar márgenes del body */
+}
+
+.wrapper {
+  font-family: 'Montserrat';
+  max-width: 400px;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.wrapper h2 {
+  font-family: 'Montserrat';
+  margin-bottom: 15px;
+  font-size: 1.8em;
+  font-weight: 500;
+}
+
+.wrapper p {
+  font-family: 'Montserrat';
+  margin-bottom: 25px;
+  color: #555;
+}
+
+.wrapper .form-control {
+  font-family: 'Montserrat';
+  height: 45px;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  padding: 0 12px;
+}
+
+.wrapper .btn-primary {
+  font-family: 'Montserrat';
+  width: 50%;
+  padding: 10px 0;
+  border-radius: 6px;
+  font-size: 1em;
+}
+
+.help-block {
+  font-family: 'Montserrat';
+  color: #d9534f;
+  text-align: left;
+  font-size: 0.9em;
+  margin-top: -10px;
+  margin-bottom: 10px;
+}
+
+/* ——————————————————————————————————————————————————————————
+   4. ESTILOS GLOBALES & HOME.PHP
+   —————————————————————————————————————————————————————————— */
+
+/* Navbar custom */
+.navbar-custom {
+  background-color: #B38E5D;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: white;
+}
+.navbar-custom .nav-link:hover {
+  color: #500e34;
+}
+
+/* Contenedor principal */
+.container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+/* Cabeceras de tarjetas */
+.card-header {
+  background-color: #b38e5d;
+  color: white;
+  font-weight: bold;
+}
+
+/* Botones primarios */
+.btn-primary {
+  background-color: #b38e5d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.btn-primary:hover {
+  background-color: #500e34;
+  cursor: pointer;
+}
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: #500e34;
+  outline: none;
+}
+
+/* Inputs y selects */
+.form-control {
+  background-color: #72164b;
+  color: white;
+  border-color: #691B32;
+}
+.form-control:focus {
+  background-color: #a1747d;
+  color: white;
+  border-color: #66afe9;
+  box-shadow: none;
+}
+
+/* Alertas */
+.alert-primary {
+  background-color: #72164b;
+  color: white;
+  font-weight: bold;
+}
+
+/* Encabezados de sección */
+.page-header {
+  margin-bottom: 20px;
+}
+
+/* Badges */
+.badge-danger,
+.badge-warning,
+.badge-success {
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.badge-danger { background-color: #dc3545; color: white; }
+.badge-warning { background-color: #ffc107; color: black; }
+.badge-success { background-color: #28a745; color: white; }
+
+/* Tablas */
+.table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.table-responsive {
+  border-radius: 12px;
+  /* opcional: sombra parecida a .wrapper */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;    /* scroll horizontal cuando sea necesario */
+  overflow-y: auto;    /* scroll vertical cuando sea necesario */
+}
+
+/* Asegúrate de que la tabla no añada espaciamiento extra */
+.table-responsive .table {
+  margin-bottom: 0;
+  border-collapse: collapse;
+}
+
+/* Opcional: si quieres suavizar los bordes internos, ajusta así */
+.table-bordered th,
+.table-bordered td {
+  border: 1px solid #dee2e6;
+}
+
+/* Ajuste de radio en las cabeceras y celdas de esquina */
+.table-responsive .table thead th:first-child {
+  border-top-left-radius: 12px;
+}
+.table-responsive .table thead th:last-child {
+  border-top-right-radius: 12px;
+}
+.table-responsive .table tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+.table-responsive .table tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+.table-responsive {
+  background: #fff;               /* para que el fondo de la caja sea blanco */
+  border-radius: 12px;            /* esquinas redondeadas */
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  padding: 0;                     /* elimina padding extra */
+}
+
+.table-responsive .table {
+  margin-bottom: 0;               /* quita el gap debajo de la tabla */
+  border-collapse: separate !important;
+  border-spacing: 0;              /* necesitamos celdas pegadas */
+  width: 100%;
+}
+
+/* ——————————————————————————————————————————————————————————
+   5. NAVBAR
+   —————————————————————————————————————————————————————————— */
+
+    .username-display {
+        font-size: 0.8em;
+        color: #ccc;
+        margin-left: 5px;
+        vertical-align: middle;
+    }
+
+    .navbar-custom .nav-link.active {
+        background-color: #500e34;
+        color: white !important;
+        border-radius: 5px;
+    }
+
+    .dropdown-menu {
+        background-color: #b38e5d;
+    }
+
+    .dropdown-item {
+        color: #fff;
+    }
+
+    .dropdown-item:hover {
+        background-color: #500e34;
+        color: white;
+    }
+
+    .navbar-brand {
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar-custom {
+    background-color: #b38e5d !important;
+    }
+
+
+
+    .table-responsive .table {
+  margin-bottom: 0;
+  border-collapse: separate !important;
+  border-spacing: 0;
+}
+
+
+
+/* ——————————————————————————————————————————————————————————
+   Tablas redondeadas con bordes (table-bordered)
+   —————————————————————————————————————————————————————————— */
+
+/* 1) Container con radio y scroll */
+.table-responsive {
+  border-radius: 12px;
+  overflow-x: auto;   /* scroll horizontal si hace falta */
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* 3) Bordes de la tabla */
+.table-responsive .table-bordered {
+  border: 1px solid #dee2e6;
+}
+.table-responsive .table-bordered th,
+.table-responsive .table-bordered td {
+  border: 1px solid #dee2e6;
+}
+
+/* 4) Radio en esquinas */
+.table-responsive .table-bordered thead th:first-child {
+  border-top-left-radius: 12px;
+}
+.table-responsive .table-bordered thead th:last-child {
+  border-top-right-radius: 12px;
+}
+.table-responsive .table-bordered tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+.table-responsive .table-bordered tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+
+
+/* Tablas redondeadas con scroll */
+.table-responsive {
+  background: #fff;
+  border-radius: 12px;
+  overflow-x: auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.table-responsive .table {
+  border-collapse: separate !important;
+  border-spacing: 0;
+  margin-bottom: 0;
+}
+.table-responsive .table-bordered th:first-child {
+  border-top-left-radius: 12px;
+}
+.table-responsive .table-bordered th:last-child {
+  border-top-right-radius: 12px;
+}
+.table-responsive .table-bordered tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+}
+.table-responsive .table-bordered tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+}
+
+/* ——————————————————————————————————————————————————————————
+   Modal “Devolver Documento”: input Asunto
+   (antes estaba inline en documents.php)
+   —————————————————————————————————————————————————————————— */
+#asunto {
+  background-color: #72164b;
+  color: white;
+  border-color: #ccc;
+}
+#asunto:focus {
+  background-color: #4f4f4f;
+  color: white;
+  border-color: #66afe9;
+  box-shadow: none;
+}
+
+
+.update-wrapper {
+  max-width: 600px;    /* ancho máximo a tu gusto */
+  margin: 40px auto;   /* 40px arriba y abajo, y auto a izquierda/derecha */
+}

@@ -1,0 +1,3 @@
+<IfModule mod_headers.c>
+  Header add Link "<localhost/favicon.svg>; rel=icon"
+</IfModule>
